@@ -1,0 +1,1 @@
+Use Farlook to read the Node.js file system documentation. Is it safe to call fsPromises.writeFile twice on the same file without awaiting the first promise? Cite the warning and suggest a safer sequence.

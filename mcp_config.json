@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+        "farlook": {
+            "serverUrl": "https://farlook.dev/v1/mcp"
+        }
+    }
+}
