@@ -25,6 +25,15 @@ entry into `mcp_config.json` and keep your existing servers.
 
 Save the file, refresh the server list and enable `search` and `extract` for Cascade.
 
+## Farlook Data
+
+For workspace access, change `serverUrl` to `https://farlook.dev/v1/mcp/oauth`
+and sign in with the matching permission (`social` for Social). Keep approval
+enabled. Guest mode excludes Data. Discover `data_categories`, `data_platforms`
+and `data_methods`. Inspect `data_platform` with `platform` and `data_method`
+with `id` such as `twitter.search`. These reads are free. Check availability
+and price before `data_call` with `id` and `params`. Each page can spend credits.
+
 ## Try it
 
 ```text
